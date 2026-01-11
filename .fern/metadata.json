@@ -1,0 +1,10 @@
+{
+  "cliVersion": "3.37.3",
+  "generatorName": "fernapi/fern-swift-sdk",
+  "generatorVersion": "0.25.4",
+  "generatorConfig": {
+    "clientClassName": "ForumClient",
+    "moduleName": "Forum"
+  },
+  "sdkVersion": "0.0.39"
+}
